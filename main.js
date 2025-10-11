@@ -1,2 +1,2 @@
-alert("Ez egy üdvözlő üzenet!");
+alert("...");
 console.log("hi");
